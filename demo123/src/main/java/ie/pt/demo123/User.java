@@ -1,4 +1,4 @@
-package ie.pt.restfulwebserviceinvestigation;
+package ie.pt.demo123;
 
 import jakarta.persistence.*;
 import lombok.*;
